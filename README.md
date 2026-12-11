@@ -17,7 +17,7 @@ pnpm lint && pnpm typecheck && pnpm build   # static site in ./out
 
 ## Content
 
-All text lives in `src/content.ts` and mirrors the CV in Google Docs (`CV_URL`).
+All text lives in `src/content.ts` and mirrors the CV PDF in `public/` (`CV_URL`).
 `OPEN_TO_WORK` toggles the "open to new opportunities" badge.
 
 Skins must only change paint, never geometry — see the note at the top of

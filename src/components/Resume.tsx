@@ -6,6 +6,7 @@ import {
   education,
   experience,
   highlights,
+  languages,
   OPEN_TO_WORK,
   profile,
   projects,
@@ -164,13 +165,14 @@ export function Resume({ skin }: { skin: Skin }) {
 
       <section className="card" aria-labelledby={id('education')}>
         <h2 className="card-label" id={id('education')}>
-          <span className="num">05</span> Education
+          <span className="num">05</span> Education &amp; languages
         </h2>
         <div className="edu">
           <div>
             <h3>{education.school}</h3>
             <p className="job-title">{education.field}</p>
             <p className="period">{education.period}</p>
+            <p className="job-title">Languages: {languages}</p>
           </div>
           <ul className="certs">
             {certificates.map((c) => (
