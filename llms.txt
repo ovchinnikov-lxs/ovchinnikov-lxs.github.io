@@ -1,0 +1,93 @@
+# Aleksandr Ovchinnikov
+
+> Aleksandr Ovchinnikov — Senior Frontend / Full-Stack Engineer with 6+ years in production across React/Next.js, Vue/Nuxt and TypeScript. Multi-brand platforms for regulated markets, performance, CI/CD, AI-assisted delivery. Based in Lisbon, Portugal — open to new opportunities.
+
+Senior Frontend / Full-Stack Engineer · React / Next · Vue / Nuxt · TypeScript. Oeiras (Lisbon area), Portugal. Portugal residence permit (highly qualified activity) — no relocation needed. Open to new opportunities.
+
+## Profile
+
+- [Portfolio](https://ovchinnikov-lxs.github.io/): this page — summary, experience, skills, education
+- [CV (PDF)](https://ovchinnikov-lxs.github.io/Aleksandr_Ovchinnikov_CV.pdf): full résumé
+- [Email](mailto:ovchinnikov.lxs@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/ovchinnikov-lxs)
+- [GitHub](https://github.com/ovchinnikov-lxs)
+
+## About
+
+Senior Frontend / Full-Stack Engineer with 6+ years in production across React/Next.js and Vue/Nuxt with TypeScript. I build multi-brand platforms for regulated markets: front-end architecture, performance (Lighthouse 27 → 82), and CI/CD that ships 20+ brands in about 8 minutes. I work on the back end behind my features, have led a front-end team as Acting Head of Frontend, and deliver with my own Claude Code framework, reviewing what it produces as critically as any other code.
+
+## Experience
+
+### BrainRocket — Frontend Engineer (2025 – present, Lisbon, Portugal (on-site))
+
+- [BrainRocket](https://www.brainrocket.com/)
+- Built front ends for 5+ brands from scratch and maintain 5+ more in regulated markets, including Canada, Sweden, Greece and Italy, with builds adapted to each jurisdiction’s content and compliance rules.
+- Own production releases for my projects: 100+ releases a year.
+- Own the shared UI library and the front-end framework the brands are built on (Angular, TypeScript).
+- Set up an AI-assisted delivery pipeline with Claude Code inside the company’s restricted-access policy: from a Jira ticket to a merge request with an e2e test, then to an automated release. Custom scripts handle repeated steps, which keeps token usage low.
+- Brought in to reinforce other teams; productive in an unfamiliar codebase from day one.
+- Translate Figma designs into pixel-perfect, responsive interfaces with complex animations.
+- Stack: Angular, TypeScript, SCSS, Claude Code, CI/CD, Figma
+
+### Wintech — Frontend Engineer (2023 – 2025, Remote)
+
+- [Wintech](https://wintechplatform.com/)
+- Worked across the stack in Vue/Nuxt and React, roughly half each, on a multi-brand platform serving 20+ brands in regulated markets, including Canada.
+- Raised Lighthouse from 27 to 82 (FCP 15 s → 1.3 s, LCP 20 s → 1.6 s, CLS to 0) with hybrid rendering in Nitro, SWR caching and Redis-based page revalidation.
+- Migrated the platform from Nuxt 2 to Nuxt 3 with Nuxt layers: a core layer for shared business logic and a visual layer per brand.
+- Redesigned CI/CD into a single build for 20+ brands with runtime config per project: a release takes ~8 minutes regardless of brand count, down from several hours per environment.
+- Built payment widgets and admin panels in React, and owned the Strapi CMS (React) end to end: content models, config schemas, custom admin components, localization and caching. Cut API responses from 300 KB to 130 KB by shaping them around the front end.
+- Built server endpoints in Nitro and maintained legacy jQuery sites with 1M+ monthly users.
+- Built a custom i18n solution with runtime locale-based page generation, and a pipeline from Tokens Studio JSON to CSS variables with per-locale theming.
+- Acting Head of Frontend (Dec 2024 – Mar 2025): planned work with other department heads, reported to the CTO, hired an engineer who passed probation, found the next Head of Frontend, and set up the review and release process.
+- Onboarded 3 engineers with SMART probation goals.
+- Stack: Vue 3, Nuxt 3, React, TypeScript, Nitro, Redis, Strapi, jQuery, CI/CD
+
+### IdaLite — Frontend Engineer (2020 – 2023, Moscow (hybrid))
+
+- [IdaLite](https://idalite.ru/)
+- Developed a website builder with 500+ customizable blocks: content, color palettes, UI kits per block, and backend API integrations (real estate layouts, mortgage calculators, booking).
+- Created an internal styleless UI library and a DX ecosystem — test libraries, linters, and CI/CD templates.
+- Built a customer account platform integrating multiple backend APIs for authentication, profiles, bookings, and domain-specific services.
+- Integrated third-party services: interactive maps on Leaflet and Google Maps (points of interest, routes, filtering) and PDF generation of apartment sheets for sales agents.
+- Stack: Vue, Nuxt, TypeScript, Leaflet, Google Maps
+
+## Projects
+
+### PetPoint — Multi-tenant SaaS for grooming businesses · Product Engineer (solo) (Oct 2026 – present)
+
+- [PetPoint](https://pet-point.app)
+- Own the product end to end: architecture, back end, releases. CRM for salons, staff, clients, pets and bookings; salon websites with online booking; platform site with Stripe subscriptions. Mobile-first, in English, Russian, Portuguese and Spanish.
+- Back end: tRPC API on PostgreSQL with Drizzle (82 migrations), tenant isolation, passkey sign-in with better-auth, Stripe subscriptions, automated database backups, release and rollback workflows.
+- Quality: 3,400+ automated tests incl. 94 Playwright E2E suites on mobile and desktop; sharded E2E runs in 11 instead of 28 min with zero flaky tests. Monorepo: 3 apps, 10 packages, 230 issues closed.
+- AI-native delivery: role-scoped Claude Code agents for development, review, security and CI, held to my architecture, rules and test-first definition of done.
+- Stack: Next.js, TypeScript, tRPC, Drizzle, PostgreSQL, better-auth, Stripe, next-intl, Playwright, Claude Code
+
+### Claude Code framework — Personal AI delivery framework (private) · Author (2026)
+
+- A framework every one of my projects plugs into: shared rules, hooks, agents and skills, connected once and updated automatically; covered by ~250 tests in CI.
+- Scripts take over repeated and complex steps so the model spends fewer tokens on routine work, and skills tell it when to apply each one and which model fits the task.
+- Stack: Claude Code, Node.js, Skills, Hooks, Agents
+
+## Skills
+
+- Frontend: TypeScript, JavaScript, React, Next.js, Vue.js, Nuxt.js, Angular, Pinia, HTML, CSS/SCSS, Tailwind CSS, jQuery
+- Backend: Node.js, Nitro, tRPC, NestJS, REST APIs, PostgreSQL, Drizzle, Redis, Strapi
+- Architecture & performance: SSR, SSG, SWR, caching, multi-brand architecture, i18n, PWA, Core Web Vitals, Lighthouse, WebPageTest
+- AI-assisted delivery: Claude Code, custom skills, agents and hooks, scripted automation, code review of generated code
+- Testing: Vitest, Playwright, Cypress
+- Delivery: Git, GitHub, GitLab, CI/CD, Vite, Webpack, Storybook
+- Engineering: Code review, mentoring, team leadership, hiring, architecture planning
+
+## Education
+
+- A.A. Leonov State Technical University, Korolev — Control and Informatics in Technical Systems (2017 – 2020 · completed 3 years)
+
+## Languages
+
+- English (professional working proficiency) · Russian (native)
+
+## Optional
+
+- [Front End Development Libraries (React) — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-93404d0a-6952-4cf2-905d-84eb9dde8147/front-end-development-libraries-v9)
+- [Responsive Web Design — freeCodeCamp](https://www.freecodecamp.org/certification/fcc-93404d0a-6952-4cf2-905d-84eb9dde8147/responsive-web-design-v9)
